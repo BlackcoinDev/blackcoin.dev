@@ -27,7 +27,7 @@
     "cypress": "^16.6.0",
     "gray-matter": "^4.0.2",
     "next": "latest",
-    "next-mdx-remote": "^4.1.0",
+    "next-mdx-remote": "^6.0.0",
     "next-remote-watch": "1.0.0",
     "prismjs": "^1.30.0",
     "react": "^18.0.0",
